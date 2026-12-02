@@ -1,0 +1,8 @@
+**/node_modules/
+**/.env*
+!**/.env.example
+**/*.bak
+**/*.log
+**/*.tmp
+.runtime/
+SMW/data/
